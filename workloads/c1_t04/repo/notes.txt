@@ -1,0 +1,7 @@
+v1.0.0 released 2026-09-01
+ - added: CSV export
+ - added: dark mode
+ - fixed: crash on empty input
+v1.1.0 released 2026-11-15
+ - added: JSON export
+ - fixed: timezone bug in reports

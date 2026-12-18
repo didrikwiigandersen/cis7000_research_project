@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Ana",
+    "age": 31,
+    "city": "Lisbon"
+  },
+  {
+    "name": "Ben",
+    "age": 27,
+    "city": "Boston"
+  },
+  {
+    "name": "Chen",
+    "age": 45,
+    "city": "Shanghai"
+  },
+  {
+    "name": "Dara",
+    "age": 38,
+    "city": "Dublin"
+  },
+  {
+    "name": "Eli",
+    "age": 22,
+    "city": "Edinburgh"
+  }
+]

@@ -1,0 +1,3 @@
+reportlab==4.4.9
+Pillow>=10,<14
+pypdfium2>=4.30,<6

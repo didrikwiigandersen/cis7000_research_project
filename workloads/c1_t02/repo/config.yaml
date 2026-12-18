@@ -1,0 +1,7 @@
+server:
+  hostname: localhost
+  port: "eighty"
+  debug: yes
+logging:
+  level: info
+  file: /var/log/app.log

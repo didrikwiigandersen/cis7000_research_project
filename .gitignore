@@ -1,0 +1,30 @@
+# Local analysis and environments
+/generated/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Downloaded projects, tool dependencies and build trees
+/workloads/c3_*/repo/
+/workloads/c3_*/solution/
+/workloads/c4_*/repo/
+node_modules/
+
+# Local runs and private configuration
+/.study/
+/results/
+/output/
+/tmp/
+/logs/
+/sweep/
+/runs/
+/replays/
+.env
+.env.*
+.aws/
+.ssh/
+*.key
+*.pem

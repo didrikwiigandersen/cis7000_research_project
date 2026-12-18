@@ -1,0 +1,1 @@
+{"type": "object", "properties": {"user_name": {"type": "string"}, "email": {"type": "string"}}, "required": ["user_name"]}
